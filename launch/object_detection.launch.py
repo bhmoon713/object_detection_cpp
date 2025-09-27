@@ -50,8 +50,8 @@ def generate_launch_description():
                 'object_markers_topic': 'object_markers',
                 'object_detected_topic': 'object_detected',
                 'target_frame': 'base_link',
-                'plane.max_x_dist': 0.8,
-                'plane.min_height': -0.3,
+                'plane.max_x_dist': 0.7,
+                'plane.min_height': -0.8, # 0.3
                 'plane.max_height': 0.0,
                 'objects.max_x_dist': 0.8,
                 'objects.min_height': 0.0,
