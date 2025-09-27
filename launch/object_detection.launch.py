@@ -50,15 +50,15 @@ def generate_launch_description():
                 'object_markers_topic': 'object_markers',
                 'object_detected_topic': 'object_detected',
                 'target_frame': 'base_link',
-                'plane.max_x_dist': 0.7,
-                'plane.min_height': -0.7, # 0.3
-                'plane.max_height': 0.0,
+                'plane.max_x_dist': 0.8,
+                'plane.min_height': -0.76, # 0.3
+                'plane.max_height': -0.74,
                 'objects.max_x_dist': 0.8,
-                'objects.min_height': 0.0,
-                'objects.max_height': 1.0,
+                'objects.min_height': -0.8,
+                'objects.max_height': -0.7,
                 'seg.plane_distance_threshold': 0.01,
                 'cluster.tolerance': 0.02,
-                'cluster.min_size': 1000,
+                'cluster.min_size': 100,
                 'cluster.max_size': 500000,
             }],
             condition=IfCondition(use_cpp)
