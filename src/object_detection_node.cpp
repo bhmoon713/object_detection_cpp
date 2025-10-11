@@ -44,7 +44,7 @@ public:
     tf_listener_(tf_buffer_)
   {
     // Topics
-    input_topic_           = declare_parameter<std::string>("input_topic", "/wrist_rgbd_depth_sensor/points");
+    input_topic_           = declare_parameter<std::string>("input_topic", "/D415/depth/image_rect_raw");
     surface_markers_topic_ = declare_parameter<std::string>("surface_markers_topic", "bench_markers");
     surface_detected_topic_= declare_parameter<std::string>("surface_detected_topic", "surface_detected");
     object_markers_topic_  = declare_parameter<std::string>("object_markers_topic", "object_markers");

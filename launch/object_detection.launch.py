@@ -44,7 +44,7 @@ def generate_launch_description():
             parameters=[{
                 'use_sim_time': use_sim_time,
                 # same topics/frames/thresholds as your Python code
-                'input_topic': '/wrist_rgbd_depth_sensor/points',
+                'input_topic': '/D415/depth/image_rect_raw ',
                 'surface_markers_topic': 'bench_markers',
                 'surface_detected_topic': 'surface_detected',
                 'object_markers_topic': 'object_markers',
